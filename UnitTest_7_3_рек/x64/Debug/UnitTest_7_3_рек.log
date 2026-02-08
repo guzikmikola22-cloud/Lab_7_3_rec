@@ -1,0 +1,5 @@
+﻿  pch.cpp
+  UnitTest_7_3_рек.cpp
+     Creating library C:\Student\Lab_7_3_рек\x64\Debug\UnitTest_7_3_рек.lib and object C:\Student\Lab_7_3_рек\x64\Debug\UnitTest_7_3_рек.exp
+LINK : warning LNK4232: name UnitTest_7_3_рек.dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest_7_3_рек.vcxproj -> C:\Student\Lab_7_3_рек\x64\Debug\UnitTest_7_3_рек.dll
